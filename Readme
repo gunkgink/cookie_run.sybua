@@ -1,0 +1,45 @@
+# 🍪 Cookie Run - AFK Farming Bot with OpenCV & Pandas Analytics
+
+An automated, human-like AFK farming bot for Cookie Run running on Android Emulators (LDPlayer / Nox / BlueStacks). Built with **Python**, **OpenCV** (Template Matching), **ADB** (Android Debug Bridge), and **Pandas / Seaborn** for tracking tap randomness and timing metrics.
+
+---
+
+## 📌 Features
+
+- 🎯 **Gaussian Spatial Randomness**: Prevents ban detection by randomizing tap coordinates using Gaussian distribution inside target bounding boxes.
+- ⏱️ **Human Reaction Timing**: Injectable reaction delay jitter and loop interval variance.
+- 🔄 **Self-Correcting Tap System**: Automatically retries clicking until screen transitions succeed.
+- 📊 **Pandas Metrics & Visual Dashboard**: Tracks spatial tap distribution on a $1600 \times 900$ grid, reaction delays, action latency, and relative loop timestamps starting at `0 min 0 sec 000 ms`.
+
+---
+
+## 🛠️ 1. Prerequisites
+
+1. **Android Emulator**: [LDPlayer](https://www.ldplayer.net/) (Recommended) set to **$1600 \times 900$ resolution, 240 DPI**.
+2. **Conda**: Installed via Anaconda or Miniconda.
+3. **ADB**: Ensure ADB is enabled in your emulator settings (Default port for LDPlayer is `127.0.0.1:5555`).
+
+---
+
+## 🚀 2. Conda Environment Setup
+
+Open your terminal (Anaconda Prompt or PowerShell) and run the following commands:
+
+```bash
+# 1. Create a new conda environment with Python 3.10
+conda create -n cookierun python=3.10 -y
+
+# 2. Activate the environment
+conda activate cookierun
+
+# 3. Install required Python packages
+pip install opencv-python numpy pandas matplotlib seaborn
+
+## to run project
+python main.py
+
+## to test that object detection
+python test.py
+
+streamlit run vis.py
+```

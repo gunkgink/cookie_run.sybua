@@ -1,0 +1,1 @@
+run_saved_at,scenario,loop_id,relative_time_str,elapsed_seconds,action_type,target_name,tap_x,tap_y,reaction_delay_ms,action_duration_ms

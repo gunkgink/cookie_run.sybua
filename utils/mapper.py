@@ -13,6 +13,7 @@ TEMPLATE_PATH_TO_NAME = {
     constant.OPEN_ALL: "OPEN_ALL",
     constant.CONFIRM: "CONFIRM",
     constant.GET_BUTTON: "GET_BUTTON",
+    constant.FAST_START_BUTTON:"FAST_START_BUTTON",
 }
 
 BUTTON_BOXES = {
@@ -26,4 +27,5 @@ BUTTON_BOXES = {
     "END_SCREEN_OK": ((456, 729), (698, 809)),
     "OPEN_ALL": ((673, 760), (898, 828)),
     "CONFIRM": ((673, 760), (898, 828)),
-}
+    "FAST_START_BUTTON":((704, 345),(884, 527))
+    }

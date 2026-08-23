@@ -27,3 +27,4 @@ SECOND_SCREEN_PLAY_BUTTON = os.path.join(
 SELECT_BOOST_BUTTON = os.path.join(TEMPLATES_DIR, "select_boost_button.png")
 STOP_BUTTON = os.path.join(TEMPLATES_DIR, "stop_button.png")
 GET_BUTTON = os.path.join(TEMPLATES_DIR,"get_button.png")
+FAST_START_BUTTON = os.path.join(TEMPLATES_DIR,"fast_start_button.png")

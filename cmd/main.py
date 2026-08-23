@@ -9,12 +9,16 @@ sys.path.append(PROJECT_ROOT)
 
 from bots.bot_with_stat import CookieRunBotWithStat
 from constant import DEVICE_ID
-from scenarios.afk_scenarios import farm_coin, farm_mystery_box
+from scenarios.afk_scenarios import farm_coin, farm_box, farm_box_boost, farm_box_fastStart_boost
 
 
 SCENARIOS = {
-    "1": ("farm_box", farm_mystery_box),
-    "2": ("farm_coin", farm_coin),
+    # "1": ("farm_box", farm_mystery_box),
+    "1": ("farm_coin", farm_coin),
+    "2": ("farm_box_2",farm_box_fastStart_boost),
+    "3": ("farm_box_3", farm_box),
+    "4": ("farm_box_6",farm_box_boost),
+    "5": ("farm_box_7",farm_box_boost)
 }
 
 
@@ -41,11 +45,14 @@ if __name__ == "__main__":
   print("====================================")
   print("   COOKIE RUN SCENARIO AUTOMATOR    ")
   print("====================================")
-  print("1. AFK Box Farm")
-  print("2. AFK Coin Farm")
+  print("1. AFK Coin Farm")
+  print("2. AFK Box2 Farm")
+  print("3. AFK Box3 Farm")
+  print("4. AFK Box6 Farm")
+  print("5. AFK Box7 Farm")
   print("====================================")
 
-  choice = input("Select scenario (1,2): ").strip()
+  choice = input("Select scenario").strip()
   runs = int(input("How many loops?: "))
 
   if choice not in SCENARIOS:
@@ -65,7 +72,7 @@ if __name__ == "__main__":
         print(f"Loop {i} failed or target button was not found. Stopping bot.")
         break
 
-      time.sleep(random.uniform(3.5, 6))
+      time.sleep(random.uniform(3.5, 11))
 
     print("\nAll loops finished.")
   except KeyboardInterrupt:
@@ -76,3 +83,5 @@ if __name__ == "__main__":
     raise
   finally:
     save_current_log(bot, scenario_name)
+    # bot.force_kill_ldplayer()
+  
